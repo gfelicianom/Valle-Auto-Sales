@@ -249,6 +249,37 @@
       ]
     },
     {
+      "id": "v-151",
+      "status": "active",
+      "make": "Kia",
+      "model": "Soul",
+      "year": 2022,
+      "color": "rojo",
+      "mileage": 25457,
+      "price": 15995,
+      "body_type": "suv",
+      "engine_liters": 2,
+      "cylinders": 4,
+      "drivetrain": "fwd",
+      "transmission": "",
+      "fuel_type": "gasoline",
+      "origin": "local",
+      "registration_fee": "",
+      "condition_tags": [],
+      "notes": "Moderna, cómoda y versátil. Una excelente oportunidad para quienes buscan estilo, espacio y economía a un precio especial.",
+      "featured": false,
+      "sold": false,
+      "photo_urls": [
+        "img/cars/v-151-1.jpg",
+        "img/cars/v-151-2.jpg",
+        "img/cars/v-151-3.jpg",
+        "img/cars/v-151-4.jpg",
+        "img/cars/v-151-5.jpg",
+        "img/cars/v-151-6.jpg",
+        "img/cars/v-151-7.jpg"
+      ]
+    },
+    {
       "id": "v-150",
       "status": "active",
       "make": "Toyota",
