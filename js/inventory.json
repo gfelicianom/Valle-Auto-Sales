@@ -249,35 +249,6 @@
       ]
     },
     {
-      "id": "v-153",
-      "status": "active",
-      "make": "Mitsubishi",
-      "model": "Mirage G4",
-      "year": 2024,
-      "color": "azul",
-      "mileage": 9952,
-      "price": 12995,
-      "body_type": "sedan",
-      "engine_liters": 1.2,
-      "cylinders": 3,
-      "drivetrain": "fwd",
-      "transmission": "automatic",
-      "fuel_type": "gasoline",
-      "origin": "local",
-      "registration_fee": "",
-      "condition_tags": [],
-      "notes": "¡Estrena estilo y economía!\nModerno, práctico y económico.\n ¡Una excelente oportunidad para llevarte un vehículo reciente a un precio espectacular!\n\n💰",
-      "featured": false,
-      "sold": false,
-      "photo_urls": [
-        "img/cars/v-153-1.jpg",
-        "img/cars/v-153-2.jpg",
-        "img/cars/v-153-3.jpg",
-        "img/cars/v-153-4.jpg",
-        "img/cars/v-153-5.jpg"
-      ]
-    },
-    {
       "id": "v-152",
       "status": "active",
       "make": "Ford",
@@ -368,37 +339,6 @@
         "img/cars/v-150-6.jpg",
         "img/cars/v-150-7.jpg",
         "img/cars/v-150-8.jpg"
-      ]
-    },
-    {
-      "id": "v-149",
-      "status": "active",
-      "make": "Nissan",
-      "model": "Rogue SV",
-      "year": 2021,
-      "color": "rojo",
-      "mileage": 54429,
-      "price": 16995,
-      "body_type": "suv",
-      "engine_liters": 2.5,
-      "cylinders": 4,
-      "drivetrain": "fwd",
-      "transmission": "automatic",
-      "fuel_type": "gasoline",
-      "origin": "local",
-      "registration_fee": "",
-      "condition_tags": [],
-      "notes": "Una SUV moderna, cómoda y versátil, perfecta para disfrutar cada viaje con estilo y comodidad. ¡Aprovecha esta excelente oportunidad!",
-      "featured": false,
-      "sold": false,
-      "photo_urls": [
-        "img/cars/v-149-1.jpg",
-        "img/cars/v-149-2.jpg",
-        "img/cars/v-149-3.jpg",
-        "img/cars/v-149-4.jpg",
-        "img/cars/v-149-5.jpg",
-        "img/cars/v-149-6.jpg",
-        "img/cars/v-149-7.jpg"
       ]
     },
     {
@@ -738,37 +678,6 @@
         "img/cars/v-134-4.jpg",
         "img/cars/v-134-5.jpg",
         "img/cars/v-134-6.jpg"
-      ]
-    },
-    {
-      "id": "v-130",
-      "status": "active",
-      "make": "Nissan",
-      "model": "Murano SL",
-      "year": 2018,
-      "color": "negro",
-      "mileage": 59272,
-      "price": 14995,
-      "body_type": "suv",
-      "engine_liters": 3.5,
-      "cylinders": 6,
-      "drivetrain": "rwd",
-      "transmission": "",
-      "fuel_type": "gasoline",
-      "origin": "local",
-      "registration_fee": "",
-      "condition_tags": [],
-      "notes": "Elegancia, comodidad y estilo en una sola SUV. Equipada con motor V6 3.5L, techo panorámico y solo 59 mil millas. ¡Una excelente oportunidad para estrenar!",
-      "featured": false,
-      "sold": false,
-      "photo_urls": [
-        "img/cars/v-130-1.jpg",
-        "img/cars/v-130-2.jpg",
-        "img/cars/v-130-3.jpg",
-        "img/cars/v-130-4.jpg",
-        "img/cars/v-130-5.jpg",
-        "img/cars/v-130-6.jpg",
-        "img/cars/v-130-7.jpg"
       ]
     },
     {
