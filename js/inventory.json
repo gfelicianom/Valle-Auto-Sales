@@ -311,6 +311,37 @@
       ]
     },
     {
+      "id": "v-160",
+      "status": "active",
+      "make": "Toyota",
+      "model": "Corolla",
+      "year": 2020,
+      "color": "negro",
+      "mileage": 62568,
+      "price": 17995,
+      "body_type": "sedan",
+      "engine_liters": 1.8,
+      "cylinders": 4,
+      "drivetrain": "fwd",
+      "transmission": "",
+      "fuel_type": "gasoline",
+      "origin": "local",
+      "registration_fee": "",
+      "condition_tags": [],
+      "notes": "Confiable, económico y cómodo, ideal para quienes buscan calidad y excelente rendimiento. ¡Aprovecha esta oportunidad y llévate el tuyo por un precio especial!",
+      "featured": false,
+      "sold": false,
+      "photo_urls": [
+        "img/cars/v-160-1.jpg",
+        "img/cars/v-160-2.jpg",
+        "img/cars/v-160-3.jpg",
+        "img/cars/v-160-4.jpg",
+        "img/cars/v-160-5.jpg",
+        "img/cars/v-160-6.jpg",
+        "img/cars/v-160-7.jpg"
+      ]
+    },
+    {
       "id": "v-159",
       "status": "active",
       "make": "Mitsubishi",
