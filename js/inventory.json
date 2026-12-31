@@ -101,7 +101,7 @@
       "year": 2023,
       "color": "negro",
       "mileage": 22425,
-      "price": 20995,
+      "price": 19995,
       "body_type": "sedan",
       "engine_liters": 2,
       "cylinders": 4,
@@ -308,6 +308,37 @@
         "img/cars/v-007-4.jpg",
         "img/cars/v-007-5.jpg",
         "img/cars/v-007-6.jpg"
+      ]
+    },
+    {
+      "id": "v-162",
+      "status": "active",
+      "make": "Hyundai",
+      "model": "Santa Fe SEL Premium Pkg",
+      "year": 2022,
+      "color": "blanco",
+      "mileage": 91273,
+      "price": 20995,
+      "body_type": "suv",
+      "engine_liters": 2.5,
+      "cylinders": 4,
+      "drivetrain": "fwd",
+      "transmission": "automatic",
+      "fuel_type": "gasoline",
+      "origin": "local",
+      "registration_fee": "",
+      "condition_tags": [],
+      "notes": "Equipada con techo panorámico, ideal para disfrutar cada viaje con comodidad y elegancia. ¡Aprovecha esta excelente oportunidad!",
+      "featured": false,
+      "sold": false,
+      "photo_urls": [
+        "img/cars/v-162-1.jpg",
+        "img/cars/v-162-2.jpg",
+        "img/cars/v-162-3.jpg",
+        "img/cars/v-162-4.jpg",
+        "img/cars/v-162-5.jpg",
+        "img/cars/v-162-6.jpg",
+        "img/cars/v-162-7.jpg"
       ]
     },
     {
